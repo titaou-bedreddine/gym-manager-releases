@@ -1,5 +1,5 @@
 {
-  "version": "14.14.2",
-  "download_url": "https://github.com/titaou-bedreddine/gym-manager-releases/releases/download/v14.14.2/GymManager.exe",
-  "changelog": "v14.14.2 — 🗄️ Correction des cartes qui « disparaissent » : chaque copie de GymManager.exe utilise le gym.db de SON dossier (vos deux bases ont été fusionnées et synchronisées) — Paramètres → Général affiche maintenant le chemin de la base utilisée.\nv14.14.1 — 🔀 Nouveau réglage « Inverser Entrée/Sortie du portail » : si le bouton ENTRÉE ouvrait le mauvais côté du tourniquet, cochez-le dans Paramètres → Automatisation — les boutons ET les scans ouvrent le bon côté, sans toucher aux fils.\nv14.14.0 — 🚪 Permission « Entrée/Sortie manuelles » (masque les boutons pour les comptes limités : entrée uniquement par carte ou Séance Libre).\nMise à jour : Paramètres → 🔍 Vérifier les mises à jour."
+  "version": "14.15.0",
+  "download_url": "https://github.com/titaou-bedreddine/gym-manager-releases/releases/download/v14.15.0/GymManager.exe",
+  "changelog": "v14.15.0 — 🔌 DÉTECTION AUTOMATIQUE DU PORT : surveillance toutes les 8 s — rebranchez le câble USB de l'Arduino, l'application se reconnecte seule ; si le numéro de port COM a changé et qu'un seul port est présent, elle le sélectionne et l'enregistre automatiquement.\nv14.14.x — 🚪 Permission Entrée/Sortie manuelles, 🔀 Inverser Entrée/Sortie du portail, 🗄️ chemin de la base visible + bases fusionnées, 🌍 traduction complète fr/ar/en, 🚿 douches, quotas séances corrigés, mise à jour avec réouverture automatique.\nMise à jour : Paramètres → 🔍 Vérifier les mises à jour."
 }
